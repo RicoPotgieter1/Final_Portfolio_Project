@@ -2,7 +2,7 @@
  My personal portfolio site, built with Next.js and Supabase.
 
 **Live site:** https://final-portfolio-project-eosin.vercel.app/
-The admin page is accessed through https://final-portfolio-project-eosin.vercel.app/admin
+**Admin page** https://final-portfolio-project-eosin.vercel.app/admin
 
 ![Home page screenshot](public/home.png)
 ![Admin page screenshot](public/admin_page.png)
