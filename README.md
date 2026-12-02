@@ -2,6 +2,7 @@
  My personal portfolio site, built with Next.js and Supabase.
 
 **Live site:** https://final-portfolio-project-eosin.vercel.app/
+
 **Admin page** https://final-portfolio-project-eosin.vercel.app/admin
 
 ![Home page screenshot](public/home.png)
