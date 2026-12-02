@@ -3,7 +3,7 @@
 
 **Live site:** https://final-portfolio-project-eosin.vercel.app/
 
-**Admin page** https://final-portfolio-project-eosin.vercel.app/admin
+**Admin page:** https://final-portfolio-project-eosin.vercel.app/admin
 
 ![Home page screenshot](public/home.png)
 ![Admin page screenshot](public/admin_page.png)
